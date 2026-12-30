@@ -2,5 +2,8 @@
 <object type="traktor.db.LocalInstanceMeta" version="2">
 	<guid>{AF7DAE92-E081-43DA-8066-E8AE826FC8DF}</guid>
 	<primaryType>traktor.mesh.MeshAsset</primaryType>
-	<blobs/>
+	<blobs>
+		<item>Model</item>
+		<item>RayTracingModel</item>
+	</blobs>
 </object>

@@ -2,5 +2,7 @@
 <object type="traktor.db.LocalInstanceMeta" version="2">
 	<guid>{9197EB8E-06E4-4579-B79E-67A9F100973D}</guid>
 	<primaryType>traktor.animation.SkeletonAsset</primaryType>
-	<blobs/>
+	<blobs>
+		<item>Model</item>
+	</blobs>
 </object>

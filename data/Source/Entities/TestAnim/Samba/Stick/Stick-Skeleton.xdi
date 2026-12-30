@@ -1,9 +1,9 @@
 <?xml version="1.0" encoding="utf-8"?>
-<object type="traktor.animation.SkeletonAsset" version="3">
+<object type="traktor.animation.SkeletonAsset" version="5,traktor.editor.Asset:1">
 	<fileName>Models/TestAnim/Samba/Stick/Stick.fbx</fileName>
+	<sourceHash>4240908251</sourceHash>
 	<offset>0, 0, 0, 1</offset>
-	<scale>0.1</scale>
-	<radius>0.25</radius>
+	<scale>0.1, 0.1, 0.1, 1</scale>
 	<invertX>false</invertX>
 	<invertZ>false</invertZ>
 </object>

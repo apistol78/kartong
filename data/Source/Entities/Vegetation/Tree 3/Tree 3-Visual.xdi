@@ -1,6 +1,7 @@
 <?xml version="1.0" encoding="utf-8"?>
-<object type="traktor.mesh.MeshAsset" version="26">
+<object type="traktor.mesh.MeshAsset" version="29,traktor.editor.Asset:1">
 	<fileName>Models/Vegetation/Tree 3.blend</fileName>
+	<sourceHash>977369868</sourceHash>
 	<importFilter/>
 	<meshType>MtInstance</meshType>
 	<materialShaders/>
@@ -11,6 +12,9 @@
 	<center>None</center>
 	<grounded>false</grounded>
 	<decalResponse>true</decalResponse>
+	<enableRaytracing>true</enableRaytracing>
+	<enableDeform>true</enableDeform>
 	<reduce>1</reduce>
+	<raytracingReduce>1</raytracingReduce>
 	<previewAngle>0</previewAngle>
 </object>

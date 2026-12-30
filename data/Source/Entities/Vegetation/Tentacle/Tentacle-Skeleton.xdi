@@ -1,9 +1,9 @@
 <?xml version="1.0" encoding="utf-8"?>
-<object type="traktor.animation.SkeletonAsset" version="3">
+<object type="traktor.animation.SkeletonAsset" version="5,traktor.editor.Asset:1">
 	<fileName>Models/Vegetation/Tentacle.blend</fileName>
+	<sourceHash>1616867804</sourceHash>
 	<offset>0, 0, 0, 1</offset>
-	<scale>1</scale>
-	<radius>0.25</radius>
+	<scale>1, 1, 1, 1</scale>
 	<invertX>false</invertX>
 	<invertZ>false</invertZ>
 </object>

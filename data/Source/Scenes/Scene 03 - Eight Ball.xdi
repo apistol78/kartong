@@ -1,10 +1,10 @@
 <?xml version="1.0" encoding="utf-8"?>
 <object type="traktor.scene.SceneAsset" version="10">
-	<worldRenderSettings type="traktor.world.WorldRenderSettings" version="42">
+	<worldRenderSettings type="traktor.world.WorldRenderSettings" version="44">
 		<viewNearZ>0.1</viewNearZ>
 		<viewFarZ>1000</viewFarZ>
 		<exposureMode>Adaptive</exposureMode>
-		<exposure>0.2</exposure>
+		<exposure>0</exposure>
 		<shadowSettings>
 			<disabled>
 				<farZ>100</farZ>
@@ -47,24 +47,17 @@
 				<quantizeProjection>true</quantizeProjection>
 			</ultra>
 		</shadowSettings>
-		<imageProcess>
-			<disabled>{00000000-0000-0000-0000-000000000000}</disabled>
-			<low>{664AD753-7DA8-3D49-8ED8-4CE4BD56ED6A}</low>
-			<medium>{00000000-0000-0000-0000-000000000000}</medium>
-			<high>{00000000-0000-0000-0000-000000000000}</high>
-			<ultra>{00000000-0000-0000-0000-000000000000}</ultra>
-		</imageProcess>
-		<colorGrading>{2FCE2D56-3358-4646-8E7E-F83F4A6281F2}</colorGrading>
 	</worldRenderSettings>
 	<worldComponents/>
 	<layers>
-		<item type="traktor.world.EntityData" version="2">
+		<item type="traktor.world.EntityData" version="3">
 			<id>{4EF295F2-DBB2-384B-9847-1064E4A49432}</id>
 			<name>Environment</name>
 			<state>
 				<visible>true</visible>
 				<dynamic>false</dynamic>
 				<locked>false</locked>
+				<resident>false</resident>
 			</state>
 			<transform>
 				<translation>-14.170444, 0, 1.713573, 0</translation>
@@ -73,20 +66,21 @@
 			<components>
 				<item type="traktor.world.GroupComponentData">
 					<entityData>
-						<item type="traktor.world.EntityData" version="2">
+						<item type="traktor.world.EntityData" version="3">
 							<id>{B054D760-E9FC-0A4A-BE0A-629D4C6C7D60}</id>
 							<name>Sky</name>
 							<state>
 								<visible>true</visible>
 								<dynamic>false</dynamic>
 								<locked>false</locked>
+								<resident>false</resident>
 							</state>
 							<transform>
 								<translation>-17.145432, -7.667942, 1.713573, 0</translation>
 								<rotation>0.405531, 0.325615, -0.15729, 0.839511</rotation>
 							</transform>
 							<components>
-								<item type="traktor.weather.SkyComponentData" version="8">
+								<item type="traktor.weather.SkyComponentData" version="9">
 									<shader>{4CF929EB-3A8B-C340-AA0A-0C5C80625BF1}</shader>
 									<texture>{00000000-0000-0000-0000-000000000000}</texture>
 									<intensity>1</intensity>
@@ -96,8 +90,9 @@
 									<clouds>true</clouds>
 									<cloudAmbientTop>0.529412, 0.94902, 1, 1</cloudAmbientTop>
 									<cloudAmbientBottom>0.160784, 0.27451, 0.360784, 1</cloudAmbientBottom>
+									<cloudCoverage>0.6</cloudCoverage>
 								</item>
-								<item type="traktor.world.LightComponentData" version="12">
+								<item type="traktor.world.LightComponentData" version="13">
 									<lightType>Directional</lightType>
 									<color>1, 1, 1, 0</color>
 									<intensity>5</intensity>
@@ -111,13 +106,14 @@
 								</item>
 							</components>
 						</item>
-						<item type="traktor.world.EntityData" version="2">
+						<item type="traktor.world.EntityData" version="3">
 							<id>{FD709720-1BDF-7441-8299-4BBC55306065}</id>
 							<name>Camera0</name>
 							<state>
 								<visible>true</visible>
 								<dynamic>false</dynamic>
 								<locked>false</locked>
+								<resident>false</resident>
 							</state>
 							<transform>
 								<translation>-56.396923, 19.568516, -124.204048, 0</translation>
@@ -132,13 +128,14 @@
 								</item>
 							</components>
 						</item>
-						<item type="traktor.world.EntityData" version="2">
+						<item type="traktor.world.EntityData" version="3">
 							<id>{2B6EC24C-3940-184D-92F1-5DF5485F44F6}</id>
 							<name>Camera1</name>
 							<state>
 								<visible>true</visible>
 								<dynamic>false</dynamic>
 								<locked>false</locked>
+								<resident>false</resident>
 							</state>
 							<transform>
 								<translation>-71.837151, 9.042342, -110.974327, 0</translation>
@@ -153,13 +150,14 @@
 								</item>
 							</components>
 						</item>
-						<item type="traktor.world.EntityData" version="2">
+						<item type="traktor.world.EntityData" version="3">
 							<id>{A211C7F0-8FDB-6347-A541-F681BE7855D0}</id>
 							<name>Reflections</name>
 							<state>
 								<visible>true</visible>
 								<dynamic>false</dynamic>
 								<locked>false</locked>
+								<resident>false</resident>
 							</state>
 							<transform>
 								<translation>61.748638, 74.367195, -107.382347, 0</translation>
@@ -176,13 +174,14 @@
 				</item>
 			</components>
 		</item>
-		<item type="traktor.world.EntityData" version="2">
+		<item type="traktor.world.EntityData" version="3">
 			<id>{181A4AF3-35E5-9E46-88CA-29A98D34BCB3}</id>
 			<name>Static</name>
 			<state>
 				<visible>true</visible>
 				<dynamic>false</dynamic>
 				<locked>false</locked>
+				<resident>false</resident>
 			</state>
 			<transform>
 				<translation>0, 0, 0, 0</translation>
@@ -191,13 +190,14 @@
 			<components>
 				<item type="traktor.world.GroupComponentData">
 					<entityData>
-						<item type="traktor.world.EntityData" version="2">
+						<item type="traktor.world.EntityData" version="3">
 							<id>{0F95D880-2DB2-6148-B873-C1099A193F86}</id>
 							<name>Road</name>
 							<state>
 								<visible>true</visible>
 								<dynamic>false</dynamic>
 								<locked>false</locked>
+								<resident>false</resident>
 							</state>
 							<transform>
 								<translation>0, 0, 0, 0</translation>
@@ -206,13 +206,14 @@
 							<components>
 								<item type="traktor.world.GroupComponentData">
 									<entityData>
-										<item type="traktor.world.EntityData" version="2">
+										<item type="traktor.world.EntityData" version="3">
 											<id>{1F369E4C-6B18-AB47-A0E6-D0E09F067FCF}</id>
 											<name>C</name>
 											<state>
 												<visible>true</visible>
 												<dynamic>false</dynamic>
 												<locked>false</locked>
+												<resident>false</resident>
 											</state>
 											<transform>
 												<translation>-60.404812, 24.853016, -41.320267, 0</translation>
@@ -225,13 +226,14 @@
 												</item>
 											</components>
 										</item>
-										<item type="traktor.world.EntityData" version="2">
+										<item type="traktor.world.EntityData" version="3">
 											<id>{CA9E22FB-6DF1-B247-9C17-A98440B17022}</id>
 											<name>C</name>
 											<state>
 												<visible>true</visible>
 												<dynamic>false</dynamic>
 												<locked>false</locked>
+												<resident>false</resident>
 											</state>
 											<transform>
 												<translation>46.806274, -2.47279, -129.128357, 0</translation>
@@ -244,13 +246,14 @@
 												</item>
 											</components>
 										</item>
-										<item type="traktor.world.EntityData" version="2">
+										<item type="traktor.world.EntityData" version="3">
 											<id>{0AB9DDE2-F99C-7746-96C4-3175B3486503}</id>
 											<name>C</name>
 											<state>
 												<visible>true</visible>
 												<dynamic>false</dynamic>
 												<locked>false</locked>
+												<resident>false</resident>
 											</state>
 											<transform>
 												<translation>109.82943, 8.002079, -187.081116, 0</translation>
@@ -263,13 +266,14 @@
 												</item>
 											</components>
 										</item>
-										<item type="traktor.world.EntityData" version="2">
+										<item type="traktor.world.EntityData" version="3">
 											<id>{95CC43A7-FB93-D945-A16D-4EEA6275192A}</id>
 											<name>C</name>
 											<state>
 												<visible>true</visible>
 												<dynamic>false</dynamic>
 												<locked>false</locked>
+												<resident>false</resident>
 											</state>
 											<transform>
 												<translation>121.282974, 35.126484, -259.220276, 0</translation>
@@ -282,13 +286,14 @@
 												</item>
 											</components>
 										</item>
-										<item type="traktor.world.EntityData" version="2">
+										<item type="traktor.world.EntityData" version="3">
 											<id>{7D80947D-A790-CD40-A707-CF274456DEAA}</id>
 											<name>C</name>
 											<state>
 												<visible>true</visible>
 												<dynamic>false</dynamic>
 												<locked>false</locked>
+												<resident>false</resident>
 											</state>
 											<transform>
 												<translation>49.336357, 48.130573, -305.339996, 0</translation>
@@ -301,13 +306,14 @@
 												</item>
 											</components>
 										</item>
-										<item type="traktor.world.EntityData" version="2">
+										<item type="traktor.world.EntityData" version="3">
 											<id>{675199ED-3F65-0443-8BD9-B4DB980CA916}</id>
 											<name>C</name>
 											<state>
 												<visible>true</visible>
 												<dynamic>false</dynamic>
 												<locked>false</locked>
+												<resident>false</resident>
 											</state>
 											<transform>
 												<translation>-54.753624, 46.629704, -287.012939, 0</translation>
@@ -320,13 +326,14 @@
 												</item>
 											</components>
 										</item>
-										<item type="traktor.world.EntityData" version="2">
+										<item type="traktor.world.EntityData" version="3">
 											<id>{552A7D7D-88FC-1040-A6D6-1FBBB8BB4F25}</id>
 											<name>C</name>
 											<state>
 												<visible>true</visible>
 												<dynamic>false</dynamic>
 												<locked>false</locked>
+												<resident>false</resident>
 											</state>
 											<transform>
 												<translation>-75.771652, 13.17664, -183.41394, 0</translation>
@@ -339,13 +346,14 @@
 												</item>
 											</components>
 										</item>
-										<item type="traktor.world.EntityData" version="2">
+										<item type="traktor.world.EntityData" version="3">
 											<id>{099DEEC6-02E6-EE46-B12E-19D55DBA681D}</id>
 											<name>C</name>
 											<state>
 												<visible>true</visible>
 												<dynamic>false</dynamic>
 												<locked>false</locked>
+												<resident>false</resident>
 											</state>
 											<transform>
 												<translation>9.479934, 31.340708, -116.515266, 0</translation>
@@ -358,13 +366,14 @@
 												</item>
 											</components>
 										</item>
-										<item type="traktor.world.EntityData" version="2">
+										<item type="traktor.world.EntityData" version="3">
 											<id>{CE6C4A84-2914-9047-8F18-4B505FFA7B1D}</id>
 											<name>C</name>
 											<state>
 												<visible>true</visible>
 												<dynamic>false</dynamic>
 												<locked>false</locked>
+												<resident>false</resident>
 											</state>
 											<transform>
 												<translation>109.102318, 34.060596, -30.860382, 0</translation>
@@ -377,13 +386,14 @@
 												</item>
 											</components>
 										</item>
-										<item type="traktor.world.EntityData" version="2">
+										<item type="traktor.world.EntityData" version="3">
 											<id>{E4A311A2-8173-5F4D-8226-151E4D9DBD17}</id>
 											<name>C</name>
 											<state>
 												<visible>true</visible>
 												<dynamic>false</dynamic>
 												<locked>false</locked>
+												<resident>false</resident>
 											</state>
 											<transform>
 												<translation>142.282318, 24.853016, 60.131775, 0</translation>
@@ -396,13 +406,14 @@
 												</item>
 											</components>
 										</item>
-										<item type="traktor.world.EntityData" version="2">
+										<item type="traktor.world.EntityData" version="3">
 											<id>{7F8F4C18-E6B7-EA41-AD09-901177699F6A}</id>
 											<name>C</name>
 											<state>
 												<visible>true</visible>
 												<dynamic>false</dynamic>
 												<locked>false</locked>
+												<resident>false</resident>
 											</state>
 											<transform>
 												<translation>45.748749, 19.546558, 89.684258, 0</translation>
@@ -415,13 +426,14 @@
 												</item>
 											</components>
 										</item>
-										<item type="traktor.world.EntityData" version="2">
+										<item type="traktor.world.EntityData" version="3">
 											<id>{D635921F-D5C0-324D-A454-0012D76B5D81}</id>
 											<name>C</name>
 											<state>
 												<visible>true</visible>
 												<dynamic>false</dynamic>
 												<locked>false</locked>
+												<resident>false</resident>
 											</state>
 											<transform>
 												<translation>-57.234211, 28.892597, 71.503181, 0</translation>
@@ -456,13 +468,14 @@
 								</item>
 							</components>
 						</item>
-						<item type="traktor.world.EntityData" version="2">
+						<item type="traktor.world.EntityData" version="3">
 							<id>{1DB547B8-EF39-4A31-A341-B013FD318034}</id>
 							<name>Poles 2</name>
 							<state>
 								<visible>true</visible>
 								<dynamic>false</dynamic>
 								<locked>false</locked>
+								<resident>false</resident>
 							</state>
 							<transform>
 								<translation>0, 0, 0, 0</translation>
@@ -481,13 +494,14 @@
 								</item>
 								<item type="traktor.world.GroupComponentData">
 									<entityData>
-										<item type="traktor.world.EntityData" version="2">
+										<item type="traktor.world.EntityData" version="3">
 											<id>{4A7E575A-4EB2-40CD-8492-F011B91B3AF3}</id>
 											<name>C</name>
 											<state>
 												<visible>true</visible>
 												<dynamic>false</dynamic>
 												<locked>false</locked>
+												<resident>false</resident>
 											</state>
 											<transform>
 												<translation>-41.502991, 25.824343, -41.095734, 0</translation>
@@ -500,13 +514,14 @@
 												</item>
 											</components>
 										</item>
-										<item type="traktor.world.EntityData" version="2">
+										<item type="traktor.world.EntityData" version="3">
 											<id>{AECF7D57-92D3-47C8-BB2D-8686FA04B597}</id>
 											<name>C</name>
 											<state>
 												<visible>true</visible>
 												<dynamic>false</dynamic>
 												<locked>false</locked>
+												<resident>false</resident>
 											</state>
 											<transform>
 												<translation>-16.491482, 17.416149, -65.022186, 0</translation>
@@ -519,13 +534,14 @@
 												</item>
 											</components>
 										</item>
-										<item type="traktor.world.EntityData" version="2">
+										<item type="traktor.world.EntityData" version="3">
 											<id>{B33F1C03-F24E-4A57-A241-F9C1D4F2555D}</id>
 											<name>C</name>
 											<state>
 												<visible>true</visible>
 												<dynamic>false</dynamic>
 												<locked>false</locked>
+												<resident>false</resident>
 											</state>
 											<transform>
 												<translation>32.001343, 3.440295, -98.786575, 0</translation>
@@ -538,13 +554,14 @@
 												</item>
 											</components>
 										</item>
-										<item type="traktor.world.EntityData" version="2">
+										<item type="traktor.world.EntityData" version="3">
 											<id>{BF5BFC7A-695B-403B-8C92-AB0D846FA4EA}</id>
 											<name>C</name>
 											<state>
 												<visible>true</visible>
 												<dynamic>false</dynamic>
 												<locked>false</locked>
+												<resident>false</resident>
 											</state>
 											<transform>
 												<translation>69.138054, -1.437912, -126.7276, 0</translation>
@@ -557,13 +574,14 @@
 												</item>
 											</components>
 										</item>
-										<item type="traktor.world.EntityData" version="2">
+										<item type="traktor.world.EntityData" version="3">
 											<id>{1E24850B-D628-44B8-AAEC-7C3C2536B964}</id>
 											<name>C</name>
 											<state>
 												<visible>true</visible>
 												<dynamic>false</dynamic>
 												<locked>false</locked>
+												<resident>false</resident>
 											</state>
 											<transform>
 												<translation>113.381592, 8.047441, -165.265381, 0</translation>
@@ -576,13 +594,14 @@
 												</item>
 											</components>
 										</item>
-										<item type="traktor.world.EntityData" version="2">
+										<item type="traktor.world.EntityData" version="3">
 											<id>{3A2AE9C9-32DA-4BA9-9663-1B39EF800673}</id>
 											<name>C</name>
 											<state>
 												<visible>true</visible>
 												<dynamic>false</dynamic>
 												<locked>false</locked>
+												<resident>false</resident>
 											</state>
 											<transform>
 												<translation>133.336731, 18.407059, -199.08725, 0</translation>
@@ -595,13 +614,14 @@
 												</item>
 											</components>
 										</item>
-										<item type="traktor.world.EntityData" version="2">
+										<item type="traktor.world.EntityData" version="3">
 											<id>{A974ED81-ED42-47A6-8E50-64D1A8907EB6}</id>
 											<name>C</name>
 											<state>
 												<visible>true</visible>
 												<dynamic>false</dynamic>
 												<locked>false</locked>
+												<resident>false</resident>
 											</state>
 											<transform>
 												<translation>138.872681, 37.972092, -258.956207, 0</translation>
@@ -614,13 +634,14 @@
 												</item>
 											</components>
 										</item>
-										<item type="traktor.world.EntityData" version="2">
+										<item type="traktor.world.EntityData" version="3">
 											<id>{39DD433D-203B-4439-9641-78617E236299}</id>
 											<name>C</name>
 											<state>
 												<visible>true</visible>
 												<dynamic>false</dynamic>
 												<locked>false</locked>
+												<resident>false</resident>
 											</state>
 											<transform>
 												<translation>102.413391, 49.188133, -302.584839, 0</translation>
@@ -651,13 +672,14 @@
 								</item>
 							</components>
 						</item>
-						<item type="traktor.world.EntityData" version="2">
+						<item type="traktor.world.EntityData" version="3">
 							<id>{322DACC0-2D33-4910-B898-965D2313E905}</id>
 							<name>Tube</name>
 							<state>
 								<visible>true</visible>
 								<dynamic>false</dynamic>
 								<locked>false</locked>
+								<resident>false</resident>
 							</state>
 							<transform>
 								<translation>0, 12.726226, 0, 0</translation>
@@ -676,13 +698,14 @@
 								</item>
 								<item type="traktor.world.GroupComponentData">
 									<entityData>
-										<item type="traktor.world.EntityData" version="2">
+										<item type="traktor.world.EntityData" version="3">
 											<id>{5DD0F161-C4E8-4EAF-926A-437768123297}</id>
 											<name>C</name>
 											<state>
 												<visible>true</visible>
 												<dynamic>false</dynamic>
 												<locked>false</locked>
+												<resident>false</resident>
 											</state>
 											<transform>
 												<translation>-37.056324, -19.377861, 2.010825, 0</translation>
@@ -695,13 +718,14 @@
 												</item>
 											</components>
 										</item>
-										<item type="traktor.world.EntityData" version="2">
+										<item type="traktor.world.EntityData" version="3">
 											<id>{BC888BA8-DEA3-43A0-8780-321C392485B4}</id>
 											<name>C</name>
 											<state>
 												<visible>true</visible>
 												<dynamic>false</dynamic>
 												<locked>false</locked>
+												<resident>false</resident>
 											</state>
 											<transform>
 												<translation>29.643745, 36.40519, 44.525871, 0</translation>
@@ -714,13 +738,14 @@
 												</item>
 											</components>
 										</item>
-										<item type="traktor.world.EntityData" version="2">
+										<item type="traktor.world.EntityData" version="3">
 											<id>{B457C7DC-7623-4AB1-9516-1C713F7ADE30}</id>
 											<name>C</name>
 											<state>
 												<visible>true</visible>
 												<dynamic>false</dynamic>
 												<locked>false</locked>
+												<resident>false</resident>
 											</state>
 											<transform>
 												<translation>102.675552, 67.246315, 39.356155, 0</translation>
@@ -733,13 +758,14 @@
 												</item>
 											</components>
 										</item>
-										<item type="traktor.world.EntityData" version="2">
+										<item type="traktor.world.EntityData" version="3">
 											<id>{7CB49B30-8F4B-4540-8A6E-94299A69C67E}</id>
 											<name>C</name>
 											<state>
 												<visible>true</visible>
 												<dynamic>false</dynamic>
 												<locked>false</locked>
+												<resident>false</resident>
 											</state>
 											<transform>
 												<translation>145.720963, 50.310352, -42.852551, 0</translation>
@@ -752,13 +778,14 @@
 												</item>
 											</components>
 										</item>
-										<item type="traktor.world.EntityData" version="2">
+										<item type="traktor.world.EntityData" version="3">
 											<id>{B59E72ED-7BED-4A2A-8F0E-824476F0C5EE}</id>
 											<name>C</name>
 											<state>
 												<visible>true</visible>
 												<dynamic>false</dynamic>
 												<locked>false</locked>
+												<resident>false</resident>
 											</state>
 											<transform>
 												<translation>96.730682, -11.465615, -109.514214, 0</translation>
@@ -771,13 +798,14 @@
 												</item>
 											</components>
 										</item>
-										<item type="traktor.world.EntityData" version="2">
+										<item type="traktor.world.EntityData" version="3">
 											<id>{9B15B76E-91D9-4991-A524-02E2E5CBD03D}</id>
 											<name>C</name>
 											<state>
 												<visible>true</visible>
 												<dynamic>false</dynamic>
 												<locked>false</locked>
+												<resident>false</resident>
 											</state>
 											<transform>
 												<translation>63.826992, -20.254429, -240.19664, 0</translation>
@@ -790,13 +818,14 @@
 												</item>
 											</components>
 										</item>
-										<item type="traktor.world.EntityData" version="2">
+										<item type="traktor.world.EntityData" version="3">
 											<id>{16A80260-C299-4AC5-991A-122FD0374B64}</id>
 											<name>C</name>
 											<state>
 												<visible>true</visible>
 												<dynamic>false</dynamic>
 												<locked>false</locked>
+												<resident>false</resident>
 											</state>
 											<transform>
 												<translation>-4.311646, 31.979355, -261.168152, 0</translation>
@@ -809,13 +838,14 @@
 												</item>
 											</components>
 										</item>
-										<item type="traktor.world.EntityData" version="2">
+										<item type="traktor.world.EntityData" version="3">
 											<id>{4D7AC300-EB4F-4CE6-9D75-21610FA5B00F}</id>
 											<name>C</name>
 											<state>
 												<visible>true</visible>
 												<dynamic>false</dynamic>
 												<locked>false</locked>
+												<resident>false</resident>
 											</state>
 											<transform>
 												<translation>-50.298752, 78.017784, -156.652527, 0</translation>
@@ -828,13 +858,14 @@
 												</item>
 											</components>
 										</item>
-										<item type="traktor.world.EntityData" version="2">
+										<item type="traktor.world.EntityData" version="3">
 											<id>{A1B67E88-3C44-4048-8F88-CD4B4E6D23A9}</id>
 											<name>C</name>
 											<state>
 												<visible>true</visible>
 												<dynamic>false</dynamic>
 												<locked>false</locked>
+												<resident>false</resident>
 											</state>
 											<transform>
 												<translation>-69.402466, 11.946451, -99.863068, 0</translation>
@@ -859,13 +890,14 @@
 								</item>
 							</components>
 						</item>
-						<item type="traktor.world.EntityData" version="2">
+						<item type="traktor.world.EntityData" version="3">
 							<id>{97B6E258-C0E7-455F-80A1-28DE74DF4A1C}</id>
 							<name>Tube</name>
 							<state>
 								<visible>true</visible>
 								<dynamic>false</dynamic>
 								<locked>false</locked>
+								<resident>false</resident>
 							</state>
 							<transform>
 								<translation>0, 9.135479, -40.393837, 0</translation>
@@ -884,13 +916,14 @@
 								</item>
 								<item type="traktor.world.GroupComponentData">
 									<entityData>
-										<item type="traktor.world.EntityData" version="2">
+										<item type="traktor.world.EntityData" version="3">
 											<id>{8090D526-0F70-4562-BBA4-923D4933F387}</id>
 											<name>C</name>
 											<state>
 												<visible>true</visible>
 												<dynamic>false</dynamic>
 												<locked>false</locked>
+												<resident>false</resident>
 											</state>
 											<transform>
 												<translation>-30.035162, -22.968609, -41.788452, 0</translation>
@@ -903,13 +936,14 @@
 												</item>
 											</components>
 										</item>
-										<item type="traktor.world.EntityData" version="2">
+										<item type="traktor.world.EntityData" version="3">
 											<id>{8A356FA2-BD25-4AF0-95FF-E757D60AE161}</id>
 											<name>C</name>
 											<state>
 												<visible>true</visible>
 												<dynamic>false</dynamic>
 												<locked>false</locked>
+												<resident>false</resident>
 											</state>
 											<transform>
 												<translation>-23.708258, 32.264351, 29.01889, 0</translation>
@@ -922,13 +956,14 @@
 												</item>
 											</components>
 										</item>
-										<item type="traktor.world.EntityData" version="2">
+										<item type="traktor.world.EntityData" version="3">
 											<id>{A600CC15-864A-45DE-AE3F-3FAC4C19A2EC}</id>
 											<name>C</name>
 											<state>
 												<visible>true</visible>
 												<dynamic>false</dynamic>
 												<locked>false</locked>
+												<resident>false</resident>
 											</state>
 											<transform>
 												<translation>57.290085, 29.502508, 64.297356, 0</translation>
@@ -941,13 +976,14 @@
 												</item>
 											</components>
 										</item>
-										<item type="traktor.world.EntityData" version="2">
+										<item type="traktor.world.EntityData" version="3">
 											<id>{26F9C13A-CBF5-4E43-8F6B-C55E0EB5696B}</id>
 											<name>C</name>
 											<state>
 												<visible>true</visible>
 												<dynamic>false</dynamic>
 												<locked>false</locked>
+												<resident>false</resident>
 											</state>
 											<transform>
 												<translation>124.70359, 59.150146, -38.724804, 0</translation>
@@ -960,13 +996,14 @@
 												</item>
 											</components>
 										</item>
-										<item type="traktor.world.EntityData" version="2">
+										<item type="traktor.world.EntityData" version="3">
 											<id>{ECED8DE2-06CE-4789-A98C-63D502CE6631}</id>
 											<name>C</name>
 											<state>
 												<visible>true</visible>
 												<dynamic>false</dynamic>
 												<locked>false</locked>
+												<resident>false</resident>
 											</state>
 											<transform>
 												<translation>104.803925, -17.714956, -148.686218, 0</translation>
@@ -979,13 +1016,14 @@
 												</item>
 											</components>
 										</item>
-										<item type="traktor.world.EntityData" version="2">
+										<item type="traktor.world.EntityData" version="3">
 											<id>{D753E46F-FB51-4256-B3D6-C248067D7D7E}</id>
 											<name>C</name>
 											<state>
 												<visible>true</visible>
 												<dynamic>false</dynamic>
 												<locked>false</locked>
+												<resident>false</resident>
 											</state>
 											<transform>
 												<translation>72.978645, -28.141722, -266.983124, 0</translation>
@@ -998,13 +1036,14 @@
 												</item>
 											</components>
 										</item>
-										<item type="traktor.world.EntityData" version="2">
+										<item type="traktor.world.EntityData" version="3">
 											<id>{501DE199-F62F-4F39-9448-209F0FE37920}</id>
 											<name>C</name>
 											<state>
 												<visible>true</visible>
 												<dynamic>false</dynamic>
 												<locked>false</locked>
+												<resident>false</resident>
 											</state>
 											<transform>
 												<translation>-4.814997, 42.36853, -284.459168, 0</translation>
@@ -1017,13 +1056,14 @@
 												</item>
 											</components>
 										</item>
-										<item type="traktor.world.EntityData" version="2">
+										<item type="traktor.world.EntityData" version="3">
 											<id>{5498D76C-5F1A-41AC-9F9B-515000455921}</id>
 											<name>C</name>
 											<state>
 												<visible>true</visible>
 												<dynamic>false</dynamic>
 												<locked>false</locked>
+												<resident>false</resident>
 											</state>
 											<transform>
 												<translation>-27.979013, 83.102356, -160.05806, 0</translation>
@@ -1036,13 +1076,14 @@
 												</item>
 											</components>
 										</item>
-										<item type="traktor.world.EntityData" version="2">
+										<item type="traktor.world.EntityData" version="3">
 											<id>{7E5CFE3B-B3D8-49DA-92BC-6D4A24592E91}</id>
 											<name>C</name>
 											<state>
 												<visible>true</visible>
 												<dynamic>false</dynamic>
 												<locked>false</locked>
+												<resident>false</resident>
 											</state>
 											<transform>
 												<translation>-47.887322, 8.355704, -111.740715, 0</translation>
@@ -1067,13 +1108,14 @@
 								</item>
 							</components>
 						</item>
-						<item type="traktor.world.EntityData" version="2">
+						<item type="traktor.world.EntityData" version="3">
 							<id>{FB1EE79F-0FF7-4C58-B2B8-CBE52C93D1F8}</id>
 							<name>Goal Checker</name>
 							<state>
 								<visible>true</visible>
 								<dynamic>false</dynamic>
 								<locked>false</locked>
+								<resident>false</resident>
 							</state>
 							<transform>
 								<translation>64.324532, -2.666957, -143.522568, 0</translation>
@@ -1089,13 +1131,14 @@
 								</item>
 							</components>
 						</item>
-						<item type="traktor.world.ExternalEntityData" version="1,traktor.world.EntityData:2">
+						<item type="traktor.world.ExternalEntityData" version="1,traktor.world.EntityData:3">
 							<id>{F7FE5E8D-B03E-4D6D-98C7-83B31B08177B}</id>
 							<name>Goal-Entity</name>
 							<state>
 								<visible>true</visible>
 								<dynamic>false</dynamic>
 								<locked>false</locked>
+								<resident>false</resident>
 							</state>
 							<transform>
 								<translation>64.599213, 4.553687, -143.364304, 0</translation>
@@ -1108,13 +1151,14 @@
 				</item>
 			</components>
 		</item>
-		<item type="traktor.world.EntityData" version="2">
+		<item type="traktor.world.EntityData" version="3">
 			<id>{756503DD-F296-DA4B-8E40-1DED2647732D}</id>
 			<name>Dynamic</name>
 			<state>
 				<visible>true</visible>
 				<dynamic>true</dynamic>
 				<locked>false</locked>
+				<resident>false</resident>
 			</state>
 			<transform>
 				<translation>0, 0, 0, 0</translation>
@@ -1123,13 +1167,14 @@
 			<components>
 				<item type="traktor.world.GroupComponentData">
 					<entityData>
-						<item type="traktor.world.ExternalEntityData" version="1,traktor.world.EntityData:2">
+						<item type="traktor.world.ExternalEntityData" version="1,traktor.world.EntityData:3">
 							<id>{064B5CC0-947D-9F47-8225-3E7F21541EAC}</id>
 							<name>Kart</name>
 							<state>
 								<visible>true</visible>
 								<dynamic>true</dynamic>
 								<locked>false</locked>
+								<resident>false</resident>
 							</state>
 							<transform>
 								<translation>45.714188, -0.334478, -124.229622, 0</translation>
@@ -1138,13 +1183,14 @@
 							<components/>
 							<entityData>{3527F644-09BE-4B55-91E7-ECC6191F32C2}</entityData>
 						</item>
-						<item type="traktor.world.ExternalEntityData" version="1,traktor.world.EntityData:2">
+						<item type="traktor.world.ExternalEntityData" version="1,traktor.world.EntityData:3">
 							<id>{31C65CD6-23DD-4D57-A658-1C22BF6F1834}</id>
 							<name>Kart</name>
 							<state>
 								<visible>true</visible>
 								<dynamic>true</dynamic>
 								<locked>false</locked>
+								<resident>false</resident>
 							</state>
 							<transform>
 								<translation>38.571419, -0.334478, -119.056488, 0</translation>
@@ -1153,13 +1199,14 @@
 							<components/>
 							<entityData>{3527F644-09BE-4B55-91E7-ECC6191F32C2}</entityData>
 						</item>
-						<item type="traktor.world.ExternalEntityData" version="1,traktor.world.EntityData:2">
+						<item type="traktor.world.ExternalEntityData" version="1,traktor.world.EntityData:3">
 							<id>{3D3C3B94-2F6E-5B47-9270-8E408693F7B7}</id>
 							<name>Kart</name>
 							<state>
 								<visible>true</visible>
 								<dynamic>true</dynamic>
 								<locked>false</locked>
+								<resident>false</resident>
 							</state>
 							<transform>
 								<translation>41.410252, -0.91183, -130.088135, 0</translation>
@@ -1168,13 +1215,14 @@
 							<components/>
 							<entityData>{3527F644-09BE-4B55-91E7-ECC6191F32C2}</entityData>
 						</item>
-						<item type="traktor.world.ExternalEntityData" version="1,traktor.world.EntityData:2">
+						<item type="traktor.world.ExternalEntityData" version="1,traktor.world.EntityData:3">
 							<id>{67705FDB-2264-4C99-8589-F2E5DC310E2B}</id>
 							<name>Kart</name>
 							<state>
 								<visible>true</visible>
 								<dynamic>true</dynamic>
 								<locked>false</locked>
+								<resident>false</resident>
 							</state>
 							<transform>
 								<translation>34.267483, -0.91183, -124.915001, 0</translation>

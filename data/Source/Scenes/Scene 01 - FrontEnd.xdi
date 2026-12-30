@@ -1,6 +1,6 @@
 <?xml version="1.0" encoding="utf-8"?>
 <object type="traktor.scene.SceneAsset" version="10">
-	<worldRenderSettings type="traktor.world.WorldRenderSettings" version="42">
+	<worldRenderSettings type="traktor.world.WorldRenderSettings" version="44">
 		<viewNearZ>0.1</viewNearZ>
 		<viewFarZ>1000</viewFarZ>
 		<exposureMode>Adaptive</exposureMode>
@@ -47,14 +47,6 @@
 				<quantizeProjection>true</quantizeProjection>
 			</ultra>
 		</shadowSettings>
-		<imageProcess>
-			<disabled>{664AD753-7DA8-3D49-8ED8-4CE4BD56ED6A}</disabled>
-			<low>{664AD753-7DA8-3D49-8ED8-4CE4BD56ED6A}</low>
-			<medium>{664AD753-7DA8-3D49-8ED8-4CE4BD56ED6A}</medium>
-			<high>{664AD753-7DA8-3D49-8ED8-4CE4BD56ED6A}</high>
-			<ultra>{664AD753-7DA8-3D49-8ED8-4CE4BD56ED6A}</ultra>
-		</imageProcess>
-		<colorGrading>{2FCE2D56-3358-4646-8E7E-F83F4A6281F2}</colorGrading>
 	</worldRenderSettings>
 	<worldComponents>
 		<item type="traktor.theater.TheaterWorldComponentData" version="1">
@@ -106,9 +98,10 @@
 			</acts>
 			<randomizeActs>false</randomizeActs>
 		</item>
-		<item type="traktor.world.FogComponentData" version="4">
+		<item type="traktor.world.FogComponentData" version="5">
 			<mediumColor>1, 1, 1, 1</mediumColor>
 			<mediumDensity>0.2</mediumDensity>
+			<mediumShader>{B9E1127F-C81B-AF40-8989-368748993908}</mediumShader>
 			<distanceFogEnable>false</distanceFogEnable>
 			<fogDistance>90</fogDistance>
 			<fogElevation>32.75</fogElevation>
@@ -120,13 +113,14 @@
 		</item>
 	</worldComponents>
 	<layers>
-		<item type="traktor.world.EntityData" version="2">
+		<item type="traktor.world.EntityData" version="3">
 			<id>{F4C32A73-D122-3344-BDE8-BEDB80D64025}</id>
 			<name>Environment</name>
 			<state>
 				<visible>true</visible>
 				<dynamic>false</dynamic>
 				<locked>false</locked>
+				<resident>false</resident>
 			</state>
 			<transform>
 				<translation>-14.170444, 0, 1.713573, 0</translation>
@@ -135,29 +129,31 @@
 			<components>
 				<item type="traktor.world.GroupComponentData">
 					<entityData>
-						<item type="traktor.world.EntityData" version="2">
+						<item type="traktor.world.EntityData" version="3">
 							<id>{69220907-020F-4ECE-A094-95B63CC1225C}</id>
 							<name>Sky</name>
 							<state>
 								<visible>true</visible>
 								<dynamic>false</dynamic>
 								<locked>false</locked>
+								<resident>false</resident>
 							</state>
 							<transform>
 								<translation>-9.443932, -1.97757, 3.657648, 0</translation>
 								<rotation>0.120704, 0.780088, -0.593028, 0.158778</rotation>
 							</transform>
 							<components>
-								<item type="traktor.weather.SkyComponentData" version="8">
+								<item type="traktor.weather.SkyComponentData" version="9">
 									<shader>{4CF929EB-3A8B-C340-AA0A-0C5C80625BF1}</shader>
 									<texture>{00000000-0000-0000-0000-000000000000}</texture>
 									<intensity>1</intensity>
 									<saturation>0.25</saturation>
-									<skyOverHorizon>0.172549, 0.392157, 0.486275, 1</skyOverHorizon>
-									<skyUnderHorizon>0.454902, 0.231373, 0.109804, 1</skyUnderHorizon>
+									<skyOverHorizon>0.407843, 0.564706, 0.631373, 1</skyOverHorizon>
+									<skyUnderHorizon>0.937255, 0.705882, 0.580392, 1</skyUnderHorizon>
 									<clouds>true</clouds>
 									<cloudAmbientTop>0.941177, 0.850981, 0.32549, 0</cloudAmbientTop>
 									<cloudAmbientBottom>0.266667, 0.188235, 0.12549, 1</cloudAmbientBottom>
+									<cloudCoverage>0.6</cloudCoverage>
 								</item>
 								<item type="traktor.world.LightComponentData" version="13">
 									<lightType>Directional</lightType>
@@ -173,13 +169,14 @@
 								</item>
 							</components>
 						</item>
-						<item type="traktor.world.EntityData" version="2">
+						<item type="traktor.world.EntityData" version="3">
 							<id>{485FEF1B-7170-F04A-915A-312559ED69CF}</id>
 							<name>Camera0</name>
 							<state>
 								<visible>true</visible>
 								<dynamic>false</dynamic>
 								<locked>false</locked>
+								<resident>false</resident>
 							</state>
 							<transform>
 								<translation>-0.675671, 29.221497, 0.795104, 0</translation>
@@ -198,13 +195,14 @@
 								</item>
 							</components>
 						</item>
-						<item type="traktor.world.EntityData" version="2">
+						<item type="traktor.world.EntityData" version="3">
 							<id>{5D1694A8-0ACF-9D46-9B39-D26C88210E73}</id>
 							<name>Reflections</name>
 							<state>
 								<visible>true</visible>
 								<dynamic>false</dynamic>
 								<locked>false</locked>
+								<resident>false</resident>
 							</state>
 							<transform>
 								<translation>-0.453257, 66.717369, 4.246349, 0</translation>
@@ -221,13 +219,14 @@
 				</item>
 			</components>
 		</item>
-		<item type="traktor.world.EntityData" version="2">
+		<item type="traktor.world.EntityData" version="3">
 			<id>{E9421DD0-33F1-7D4D-91B3-F0DD0D37E863}</id>
 			<name>Static</name>
 			<state>
 				<visible>true</visible>
 				<dynamic>false</dynamic>
 				<locked>false</locked>
+				<resident>false</resident>
 			</state>
 			<transform>
 				<translation>0, 0, 0, 0</translation>
@@ -236,13 +235,14 @@
 			<components>
 				<item type="traktor.world.GroupComponentData">
 					<entityData>
-						<item type="traktor.world.ExternalEntityData" version="1,traktor.world.EntityData:2">
+						<item type="traktor.world.ExternalEntityData" version="1,traktor.world.EntityData:3">
 							<id>{D2164583-7DB6-5744-983F-244D51B7A82F}</id>
 							<name>Kart</name>
 							<state>
 								<visible>true</visible>
 								<dynamic>false</dynamic>
 								<locked>false</locked>
+								<resident>false</resident>
 							</state>
 							<transform>
 								<translation>6.000017, 24.405029, -3.690942, 0</translation>
@@ -251,13 +251,14 @@
 							<components/>
 							<entityData>{3527F644-09BE-4B55-91E7-ECC6191F32C2}</entityData>
 						</item>
-						<item type="traktor.world.ExternalEntityData" version="1,traktor.world.EntityData:2">
+						<item type="traktor.world.ExternalEntityData" version="1,traktor.world.EntityData:3">
 							<id>{4D04FD11-4B7A-C14A-879C-0CC6C0D4B2FC}</id>
 							<name>Kart</name>
 							<state>
 								<visible>true</visible>
 								<dynamic>false</dynamic>
 								<locked>false</locked>
+								<resident>false</resident>
 							</state>
 							<transform>
 								<translation>-1.240816, 24.410341, -6.208402, 0</translation>
@@ -266,13 +267,14 @@
 							<components/>
 							<entityData>{3527F644-09BE-4B55-91E7-ECC6191F32C2}</entityData>
 						</item>
-						<item type="traktor.world.ExternalEntityData" version="1,traktor.world.EntityData:2">
+						<item type="traktor.world.ExternalEntityData" version="1,traktor.world.EntityData:3">
 							<id>{AC4F0BF0-7F83-914C-9622-C38EA270E1BF}</id>
 							<name>Kart</name>
 							<state>
 								<visible>true</visible>
 								<dynamic>false</dynamic>
 								<locked>false</locked>
+								<resident>false</resident>
 							</state>
 							<transform>
 								<translation>-5.705182, 24.390541, -7.060198, 0</translation>
@@ -281,13 +283,14 @@
 							<components/>
 							<entityData>{3527F644-09BE-4B55-91E7-ECC6191F32C2}</entityData>
 						</item>
-						<item type="traktor.world.ExternalEntityData" version="1,traktor.world.EntityData:2">
+						<item type="traktor.world.ExternalEntityData" version="1,traktor.world.EntityData:3">
 							<id>{609ECC78-B5DC-9A45-B305-27C61A141A24}</id>
 							<name>Kart</name>
 							<state>
 								<visible>true</visible>
 								<dynamic>false</dynamic>
 								<locked>false</locked>
+								<resident>false</resident>
 							</state>
 							<transform>
 								<translation>3.024656, 24.413595, -5.977217, 0</translation>
@@ -296,13 +299,14 @@
 							<components/>
 							<entityData>{3527F644-09BE-4B55-91E7-ECC6191F32C2}</entityData>
 						</item>
-						<item type="traktor.world.ExternalEntityData" version="1,traktor.world.EntityData:2">
+						<item type="traktor.world.ExternalEntityData" version="1,traktor.world.EntityData:3">
 							<id>{20599C55-6B04-483B-A4F2-7A2B8593AE59}</id>
 							<name>Tree 1</name>
 							<state>
 								<visible>true</visible>
 								<dynamic>false</dynamic>
 								<locked>false</locked>
+								<resident>false</resident>
 							</state>
 							<transform>
 								<translation>-48.128162, 11.503222, -55.460232, 0</translation>
@@ -311,13 +315,14 @@
 							<components/>
 							<entityData>{87D9EDC0-6119-45F7-9E7D-5B48295584BA}</entityData>
 						</item>
-						<item type="traktor.world.ExternalEntityData" version="1,traktor.world.EntityData:2">
+						<item type="traktor.world.ExternalEntityData" version="1,traktor.world.EntityData:3">
 							<id>{92639C33-D4F2-43B9-8E56-E90261EB31B7}</id>
 							<name>Tree 1</name>
 							<state>
 								<visible>true</visible>
 								<dynamic>false</dynamic>
 								<locked>false</locked>
+								<resident>false</resident>
 							</state>
 							<transform>
 								<translation>-85.698105, 13.447662, -164.48204, 0</translation>
@@ -326,13 +331,14 @@
 							<components/>
 							<entityData>{87D9EDC0-6119-45F7-9E7D-5B48295584BA}</entityData>
 						</item>
-						<item type="traktor.world.ExternalEntityData" version="1,traktor.world.EntityData:2">
+						<item type="traktor.world.ExternalEntityData" version="1,traktor.world.EntityData:3">
 							<id>{19CFF557-E45F-4231-9AB5-8347352F3D53}</id>
 							<name>Tree 1</name>
 							<state>
 								<visible>true</visible>
 								<dynamic>false</dynamic>
 								<locked>false</locked>
+								<resident>false</resident>
 							</state>
 							<transform>
 								<translation>10.355285, 20.82966, -163.31871, 0</translation>
@@ -341,13 +347,14 @@
 							<components/>
 							<entityData>{87D9EDC0-6119-45F7-9E7D-5B48295584BA}</entityData>
 						</item>
-						<item type="traktor.world.ExternalEntityData" version="1,traktor.world.EntityData:2">
+						<item type="traktor.world.ExternalEntityData" version="1,traktor.world.EntityData:3">
 							<id>{195967B1-05AD-40C2-9611-93546A641693}</id>
 							<name>Tree 1</name>
 							<state>
 								<visible>true</visible>
 								<dynamic>false</dynamic>
 								<locked>false</locked>
+								<resident>false</resident>
 							</state>
 							<transform>
 								<translation>-53.06612, 10.798821, -171.002136, 0</translation>
@@ -356,13 +363,14 @@
 							<components/>
 							<entityData>{87D9EDC0-6119-45F7-9E7D-5B48295584BA}</entityData>
 						</item>
-						<item type="traktor.world.ExternalEntityData" version="1,traktor.world.EntityData:2">
+						<item type="traktor.world.ExternalEntityData" version="1,traktor.world.EntityData:3">
 							<id>{7CCEB34E-8A0F-4171-B458-EEF499C86016}</id>
 							<name>Tree 1</name>
 							<state>
 								<visible>true</visible>
 								<dynamic>false</dynamic>
 								<locked>false</locked>
+								<resident>false</resident>
 							</state>
 							<transform>
 								<translation>53.625496, 22.060022, -152.302429, 0</translation>
@@ -371,13 +379,14 @@
 							<components/>
 							<entityData>{87D9EDC0-6119-45F7-9E7D-5B48295584BA}</entityData>
 						</item>
-						<item type="traktor.world.ExternalEntityData" version="1,traktor.world.EntityData:2">
+						<item type="traktor.world.ExternalEntityData" version="1,traktor.world.EntityData:3">
 							<id>{D93013BA-F738-4991-AF9C-594D72EBD331}</id>
 							<name>Tree 1</name>
 							<state>
 								<visible>true</visible>
 								<dynamic>false</dynamic>
 								<locked>false</locked>
+								<resident>false</resident>
 							</state>
 							<transform>
 								<translation>142.468643, 41.015182, -198.898102, 0</translation>
@@ -386,13 +395,14 @@
 							<components/>
 							<entityData>{87D9EDC0-6119-45F7-9E7D-5B48295584BA}</entityData>
 						</item>
-						<item type="traktor.world.ExternalEntityData" version="1,traktor.world.EntityData:2">
+						<item type="traktor.world.ExternalEntityData" version="1,traktor.world.EntityData:3">
 							<id>{8C9C3C0B-9762-49DB-A45C-95FAD8F9A3DD}</id>
 							<name>Tree 1</name>
 							<state>
 								<visible>true</visible>
 								<dynamic>false</dynamic>
 								<locked>false</locked>
+								<resident>false</resident>
 							</state>
 							<transform>
 								<translation>184.085129, 38.693043, -198.869522, 0</translation>
@@ -401,13 +411,14 @@
 							<components/>
 							<entityData>{87D9EDC0-6119-45F7-9E7D-5B48295584BA}</entityData>
 						</item>
-						<item type="traktor.world.ExternalEntityData" version="1,traktor.world.EntityData:2">
+						<item type="traktor.world.ExternalEntityData" version="1,traktor.world.EntityData:3">
 							<id>{27A5C400-704C-4EEC-B7BC-1CDCA4E0C62B}</id>
 							<name>Tree 1</name>
 							<state>
 								<visible>true</visible>
 								<dynamic>false</dynamic>
 								<locked>false</locked>
+								<resident>false</resident>
 							</state>
 							<transform>
 								<translation>42.541763, 9.371979, -35.989719, 0</translation>
@@ -416,13 +427,14 @@
 							<components/>
 							<entityData>{87D9EDC0-6119-45F7-9E7D-5B48295584BA}</entityData>
 						</item>
-						<item type="traktor.world.ExternalEntityData" version="1,traktor.world.EntityData:2">
+						<item type="traktor.world.ExternalEntityData" version="1,traktor.world.EntityData:3">
 							<id>{6DF77061-5329-40A0-A060-E363ED7E92F0}</id>
 							<name>Tree 1</name>
 							<state>
 								<visible>true</visible>
 								<dynamic>false</dynamic>
 								<locked>false</locked>
+								<resident>false</resident>
 							</state>
 							<transform>
 								<translation>53.600388, 7.514562, -35.093563, 0</translation>
@@ -431,13 +443,14 @@
 							<components/>
 							<entityData>{87D9EDC0-6119-45F7-9E7D-5B48295584BA}</entityData>
 						</item>
-						<item type="traktor.world.ExternalEntityData" version="1,traktor.world.EntityData:2">
+						<item type="traktor.world.ExternalEntityData" version="1,traktor.world.EntityData:3">
 							<id>{3FB63071-FD2C-4649-BA22-E5698AD7C29C}</id>
 							<name>Tree 5</name>
 							<state>
 								<visible>true</visible>
 								<dynamic>false</dynamic>
 								<locked>false</locked>
+								<resident>false</resident>
 							</state>
 							<transform>
 								<translation>-31.247458, 10.175268, -51.037029, 0</translation>
@@ -446,13 +459,14 @@
 							<components/>
 							<entityData>{E0CFEA9A-FFAE-46A5-995B-5454D5DD4578}</entityData>
 						</item>
-						<item type="traktor.world.ExternalEntityData" version="1,traktor.world.EntityData:2">
+						<item type="traktor.world.ExternalEntityData" version="1,traktor.world.EntityData:3">
 							<id>{34074A88-D769-A041-98C0-0565CFA9405F}</id>
 							<name>Tree 5</name>
 							<state>
 								<visible>true</visible>
 								<dynamic>false</dynamic>
 								<locked>false</locked>
+								<resident>false</resident>
 							</state>
 							<transform>
 								<translation>-68.749268, 13.965916, -160.314377, 0</translation>
@@ -461,13 +475,14 @@
 							<components/>
 							<entityData>{E0CFEA9A-FFAE-46A5-995B-5454D5DD4578}</entityData>
 						</item>
-						<item type="traktor.world.ExternalEntityData" version="1,traktor.world.EntityData:2">
+						<item type="traktor.world.ExternalEntityData" version="1,traktor.world.EntityData:3">
 							<id>{E618CEC1-6C10-1440-8C57-0B597FE65D77}</id>
 							<name>Tree 5</name>
 							<state>
 								<visible>true</visible>
 								<dynamic>false</dynamic>
 								<locked>false</locked>
+								<resident>false</resident>
 							</state>
 							<transform>
 								<translation>-107.193428, 13.965916, -165.966858, 0</translation>
@@ -476,13 +491,14 @@
 							<components/>
 							<entityData>{E0CFEA9A-FFAE-46A5-995B-5454D5DD4578}</entityData>
 						</item>
-						<item type="traktor.world.ExternalEntityData" version="1,traktor.world.EntityData:2">
+						<item type="traktor.world.ExternalEntityData" version="1,traktor.world.EntityData:3">
 							<id>{70C9FB54-534D-8F42-9FB8-61EC49E50B62}</id>
 							<name>Tree 5</name>
 							<state>
 								<visible>true</visible>
 								<dynamic>false</dynamic>
 								<locked>false</locked>
+								<resident>false</resident>
 							</state>
 							<transform>
 								<translation>-17.448856, 20.198034, -176.071045, 0</translation>
@@ -491,13 +507,14 @@
 							<components/>
 							<entityData>{E0CFEA9A-FFAE-46A5-995B-5454D5DD4578}</entityData>
 						</item>
-						<item type="traktor.world.ExternalEntityData" version="1,traktor.world.EntityData:2">
+						<item type="traktor.world.ExternalEntityData" version="1,traktor.world.EntityData:3">
 							<id>{2C184AA2-011D-4DB0-B483-F7C6E498F54A}</id>
 							<name>Tree 5</name>
 							<state>
 								<visible>true</visible>
 								<dynamic>false</dynamic>
 								<locked>false</locked>
+								<resident>false</resident>
 							</state>
 							<transform>
 								<translation>49.452259, 28.291365, -217.323532, 0</translation>
@@ -506,13 +523,14 @@
 							<components/>
 							<entityData>{E0CFEA9A-FFAE-46A5-995B-5454D5DD4578}</entityData>
 						</item>
-						<item type="traktor.world.ExternalEntityData" version="1,traktor.world.EntityData:2">
+						<item type="traktor.world.ExternalEntityData" version="1,traktor.world.EntityData:3">
 							<id>{2D1B36A3-BF18-CF46-A9D9-75BD8FC8C9E7}</id>
 							<name>Tree 5</name>
 							<state>
 								<visible>true</visible>
 								<dynamic>false</dynamic>
 								<locked>false</locked>
+								<resident>false</resident>
 							</state>
 							<transform>
 								<translation>76.449448, 20.198034, -150.301834, 0</translation>
@@ -521,13 +539,14 @@
 							<components/>
 							<entityData>{E0CFEA9A-FFAE-46A5-995B-5454D5DD4578}</entityData>
 						</item>
-						<item type="traktor.world.ExternalEntityData" version="1,traktor.world.EntityData:2">
+						<item type="traktor.world.ExternalEntityData" version="1,traktor.world.EntityData:3">
 							<id>{8B4DC324-1F89-924C-B746-863290394563}</id>
 							<name>Tree 5</name>
 							<state>
 								<visible>true</visible>
 								<dynamic>false</dynamic>
 								<locked>false</locked>
+								<resident>false</resident>
 							</state>
 							<transform>
 								<translation>85.783714, 37.208958, -175.545761, 0</translation>
@@ -536,13 +555,14 @@
 							<components/>
 							<entityData>{E0CFEA9A-FFAE-46A5-995B-5454D5DD4578}</entityData>
 						</item>
-						<item type="traktor.world.ExternalEntityData" version="1,traktor.world.EntityData:2">
+						<item type="traktor.world.ExternalEntityData" version="1,traktor.world.EntityData:3">
 							<id>{31A5DEB3-7B5A-4C9F-BE26-08F5577005EA}</id>
 							<name>Tree 5</name>
 							<state>
 								<visible>true</visible>
 								<dynamic>false</dynamic>
 								<locked>false</locked>
+								<resident>false</resident>
 							</state>
 							<transform>
 								<translation>147.707428, 48.542019, -175.545761, 0</translation>
@@ -551,13 +571,14 @@
 							<components/>
 							<entityData>{E0CFEA9A-FFAE-46A5-995B-5454D5DD4578}</entityData>
 						</item>
-						<item type="traktor.world.ExternalEntityData" version="1,traktor.world.EntityData:2">
+						<item type="traktor.world.ExternalEntityData" version="1,traktor.world.EntityData:3">
 							<id>{A6E16466-541B-42BB-92D0-312A97BF5C7F}</id>
 							<name>Tree 5</name>
 							<state>
 								<visible>true</visible>
 								<dynamic>false</dynamic>
 								<locked>false</locked>
+								<resident>false</resident>
 							</state>
 							<transform>
 								<translation>187.843811, 48.542019, -181.382614, 0</translation>
@@ -566,13 +587,14 @@
 							<components/>
 							<entityData>{E0CFEA9A-FFAE-46A5-995B-5454D5DD4578}</entityData>
 						</item>
-						<item type="traktor.world.ExternalEntityData" version="1,traktor.world.EntityData:2">
+						<item type="traktor.world.ExternalEntityData" version="1,traktor.world.EntityData:3">
 							<id>{4D756DFB-003F-4911-83E5-0CE29F683D1D}</id>
 							<name>Tree 5</name>
 							<state>
 								<visible>true</visible>
 								<dynamic>false</dynamic>
 								<locked>false</locked>
+								<resident>false</resident>
 							</state>
 							<transform>
 								<translation>226.763382, 35.036304, -128.605652, 0</translation>
@@ -581,13 +603,14 @@
 							<components/>
 							<entityData>{E0CFEA9A-FFAE-46A5-995B-5454D5DD4578}</entityData>
 						</item>
-						<item type="traktor.world.ExternalEntityData" version="1,traktor.world.EntityData:2">
+						<item type="traktor.world.ExternalEntityData" version="1,traktor.world.EntityData:3">
 							<id>{C2E896BE-553D-44B1-9CB0-8C2D56116C08}</id>
 							<name>Tree 5</name>
 							<state>
 								<visible>true</visible>
 								<dynamic>false</dynamic>
 								<locked>false</locked>
+								<resident>false</resident>
 							</state>
 							<transform>
 								<translation>-43.866356, 10.175268, -35.708939, 0</translation>
@@ -596,13 +619,14 @@
 							<components/>
 							<entityData>{E0CFEA9A-FFAE-46A5-995B-5454D5DD4578}</entityData>
 						</item>
-						<item type="traktor.world.ExternalEntityData" version="1,traktor.world.EntityData:2">
+						<item type="traktor.world.ExternalEntityData" version="1,traktor.world.EntityData:3">
 							<id>{39773F59-461A-4460-9F55-7EC0C72D8488}</id>
 							<name>Tree 5</name>
 							<state>
 								<visible>true</visible>
 								<dynamic>false</dynamic>
 								<locked>false</locked>
+								<resident>false</resident>
 							</state>
 							<transform>
 								<translation>43.938118, 10.175268, -18.316601, 0</translation>
@@ -611,13 +635,14 @@
 							<components/>
 							<entityData>{E0CFEA9A-FFAE-46A5-995B-5454D5DD4578}</entityData>
 						</item>
-						<item type="traktor.world.ExternalEntityData" version="1,traktor.world.EntityData:2">
+						<item type="traktor.world.ExternalEntityData" version="1,traktor.world.EntityData:3">
 							<id>{D9961CB7-1417-4007-8488-E8B5D21556A4}</id>
 							<name>Tree 5</name>
 							<state>
 								<visible>true</visible>
 								<dynamic>false</dynamic>
 								<locked>false</locked>
+								<resident>false</resident>
 							</state>
 							<transform>
 								<translation>58.506969, 10.175268, -10.293368, 0</translation>
@@ -626,13 +651,14 @@
 							<components/>
 							<entityData>{E0CFEA9A-FFAE-46A5-995B-5454D5DD4578}</entityData>
 						</item>
-						<item type="traktor.world.ExternalEntityData" version="1,traktor.world.EntityData:2">
+						<item type="traktor.world.ExternalEntityData" version="1,traktor.world.EntityData:3">
 							<id>{AED765E2-33E3-4ED2-9CC5-2734046650A9}</id>
 							<name>Tree 4</name>
 							<state>
 								<visible>true</visible>
 								<dynamic>false</dynamic>
 								<locked>false</locked>
+								<resident>false</resident>
 							</state>
 							<transform>
 								<translation>43.576553, 1.586754, -41.529621, 0</translation>
@@ -641,13 +667,14 @@
 							<components/>
 							<entityData>{35427C92-3197-4641-A1F5-31248037416B}</entityData>
 						</item>
-						<item type="traktor.world.ExternalEntityData" version="1,traktor.world.EntityData:2">
+						<item type="traktor.world.ExternalEntityData" version="1,traktor.world.EntityData:3">
 							<id>{D7C57D31-A2A5-B34D-BA63-FA538CA923B2}</id>
 							<name>Tree 4</name>
 							<state>
 								<visible>true</visible>
 								<dynamic>false</dynamic>
 								<locked>false</locked>
+								<resident>false</resident>
 							</state>
 							<transform>
 								<translation>33.216442, 28.445349, -189.17453, 0</translation>
@@ -656,13 +683,14 @@
 							<components/>
 							<entityData>{35427C92-3197-4641-A1F5-31248037416B}</entityData>
 						</item>
-						<item type="traktor.world.ExternalEntityData" version="1,traktor.world.EntityData:2">
+						<item type="traktor.world.ExternalEntityData" version="1,traktor.world.EntityData:3">
 							<id>{6574E8A7-0658-A34F-81EC-22B1D2801C2A}</id>
 							<name>Tree 4</name>
 							<state>
 								<visible>true</visible>
 								<dynamic>false</dynamic>
 								<locked>false</locked>
+								<resident>false</resident>
 							</state>
 							<transform>
 								<translation>-8.997329, 32.854527, -203.769119, 0</translation>
@@ -671,13 +699,14 @@
 							<components/>
 							<entityData>{35427C92-3197-4641-A1F5-31248037416B}</entityData>
 						</item>
-						<item type="traktor.world.ExternalEntityData" version="1,traktor.world.EntityData:2">
+						<item type="traktor.world.ExternalEntityData" version="1,traktor.world.EntityData:3">
 							<id>{44298FEF-F457-CC4C-945D-7BF79A22ED9C}</id>
 							<name>Tree 4</name>
 							<state>
 								<visible>true</visible>
 								<dynamic>false</dynamic>
 								<locked>false</locked>
+								<resident>false</resident>
 							</state>
 							<transform>
 								<translation>-44.809097, 18.069286, -203.769119, 0</translation>
@@ -686,13 +715,14 @@
 							<components/>
 							<entityData>{35427C92-3197-4641-A1F5-31248037416B}</entityData>
 						</item>
-						<item type="traktor.world.ExternalEntityData" version="1,traktor.world.EntityData:2">
+						<item type="traktor.world.ExternalEntityData" version="1,traktor.world.EntityData:3">
 							<id>{5590E378-5A6D-464F-B78C-CA27720203A0}</id>
 							<name>Plant 1</name>
 							<state>
 								<visible>true</visible>
 								<dynamic>false</dynamic>
 								<locked>false</locked>
+								<resident>false</resident>
 							</state>
 							<transform>
 								<translation>24.356201, 7.799458, -31.44062, 0</translation>
@@ -701,13 +731,14 @@
 							<components/>
 							<entityData>{866684AB-577A-F845-8A2E-43BA2AD093C9}</entityData>
 						</item>
-						<item type="traktor.world.ExternalEntityData" version="1,traktor.world.EntityData:2">
+						<item type="traktor.world.ExternalEntityData" version="1,traktor.world.EntityData:3">
 							<id>{D1CF9DAF-3EB2-46E2-BD47-4E4A5F4B7D7A}</id>
 							<name>Plant 1</name>
 							<state>
 								<visible>true</visible>
 								<dynamic>false</dynamic>
 								<locked>false</locked>
+								<resident>false</resident>
 							</state>
 							<transform>
 								<translation>-29.980263, 7.799458, -36.263496, 0</translation>
@@ -716,13 +747,14 @@
 							<components/>
 							<entityData>{866684AB-577A-F845-8A2E-43BA2AD093C9}</entityData>
 						</item>
-						<item type="traktor.world.ExternalEntityData" version="1,traktor.world.EntityData:2">
+						<item type="traktor.world.ExternalEntityData" version="1,traktor.world.EntityData:3">
 							<id>{05649214-A895-4464-A970-299C72F619F5}</id>
 							<name>Plant 1</name>
 							<state>
 								<visible>true</visible>
 								<dynamic>false</dynamic>
 								<locked>false</locked>
+								<resident>false</resident>
 							</state>
 							<transform>
 								<translation>-22.219835, 7.799458, -59.470058, 0</translation>
@@ -731,13 +763,14 @@
 							<components/>
 							<entityData>{866684AB-577A-F845-8A2E-43BA2AD093C9}</entityData>
 						</item>
-						<item type="traktor.world.ExternalEntityData" version="1,traktor.world.EntityData:2">
+						<item type="traktor.world.ExternalEntityData" version="1,traktor.world.EntityData:3">
 							<id>{C5DFB40F-E4BC-4A06-9AB0-0A96FD864098}</id>
 							<name>Plant 1</name>
 							<state>
 								<visible>true</visible>
 								<dynamic>false</dynamic>
 								<locked>false</locked>
+								<resident>false</resident>
 							</state>
 							<transform>
 								<translation>-40.608292, 12.013426, -163.041748, 0</translation>
@@ -746,13 +779,14 @@
 							<components/>
 							<entityData>{866684AB-577A-F845-8A2E-43BA2AD093C9}</entityData>
 						</item>
-						<item type="traktor.world.ExternalEntityData" version="1,traktor.world.EntityData:2">
+						<item type="traktor.world.ExternalEntityData" version="1,traktor.world.EntityData:3">
 							<id>{232E6229-F0CC-9F45-B33A-693BB31291BC}</id>
 							<name>Plant 1</name>
 							<state>
 								<visible>true</visible>
 								<dynamic>false</dynamic>
 								<locked>false</locked>
+								<resident>false</resident>
 							</state>
 							<transform>
 								<translation>45.674011, 21.238989, -163.041748, 0</translation>
@@ -761,13 +795,14 @@
 							<components/>
 							<entityData>{866684AB-577A-F845-8A2E-43BA2AD093C9}</entityData>
 						</item>
-						<item type="traktor.world.ExternalEntityData" version="1,traktor.world.EntityData:2">
+						<item type="traktor.world.ExternalEntityData" version="1,traktor.world.EntityData:3">
 							<id>{9664D484-08BF-2241-B50E-9406001CD6FA}</id>
 							<name>Plant 1</name>
 							<state>
 								<visible>true</visible>
 								<dynamic>false</dynamic>
 								<locked>false</locked>
+								<resident>false</resident>
 							</state>
 							<transform>
 								<translation>92.239449, 21.238989, -146.402756, 0</translation>
@@ -776,13 +811,14 @@
 							<components/>
 							<entityData>{866684AB-577A-F845-8A2E-43BA2AD093C9}</entityData>
 						</item>
-						<item type="traktor.world.ExternalEntityData" version="1,traktor.world.EntityData:2">
+						<item type="traktor.world.ExternalEntityData" version="1,traktor.world.EntityData:3">
 							<id>{1F6E00D0-D0D2-0741-8A04-FDEDCCBF5BAE}</id>
 							<name>Plateau</name>
 							<state>
 								<visible>true</visible>
 								<dynamic>false</dynamic>
 								<locked>false</locked>
+								<resident>false</resident>
 							</state>
 							<transform>
 								<translation>-2.046067, 23.758457, 2.311975, 0</translation>
@@ -791,13 +827,14 @@
 							<components/>
 							<entityData>{1168ABF7-04BC-894B-9E13-A80E9DB925CC}</entityData>
 						</item>
-						<item type="traktor.world.EntityData" version="2">
+						<item type="traktor.world.EntityData" version="3">
 							<id>{7B7BEA02-D6FB-4421-A915-BB0EFE83FC2B}</id>
 							<name>Victory</name>
 							<state>
 								<visible>true</visible>
 								<dynamic>false</dynamic>
 								<locked>false</locked>
+								<resident>false</resident>
 							</state>
 							<transform>
 								<translation>-7.756406, 22.004177, -14.142313, 0</translation>
@@ -809,13 +846,14 @@
 								</item>
 							</components>
 						</item>
-						<item type="traktor.world.EntityData" version="2">
+						<item type="traktor.world.EntityData" version="3">
 							<id>{6B8A340E-9EBA-4742-BA3B-4A3361914770}</id>
 							<name>Victory</name>
 							<state>
 								<visible>true</visible>
 								<dynamic>false</dynamic>
 								<locked>false</locked>
+								<resident>false</resident>
 							</state>
 							<transform>
 								<translation>11.252842, 22.004177, -9.317028, 0</translation>
@@ -827,13 +865,14 @@
 								</item>
 							</components>
 						</item>
-						<item type="traktor.world.ExternalEntityData" version="1,traktor.world.EntityData:2">
+						<item type="traktor.world.ExternalEntityData" version="1,traktor.world.EntityData:3">
 							<id>{090B2A0C-D1DC-475C-A0DE-8664A9646293}</id>
 							<name>Rock 02</name>
 							<state>
 								<visible>true</visible>
 								<dynamic>false</dynamic>
 								<locked>false</locked>
+								<resident>false</resident>
 							</state>
 							<transform>
 								<translation>-13.754985, 11.398551, -43.11319, 0</translation>
@@ -842,13 +881,14 @@
 							<components/>
 							<entityData>{59E61CFC-CC27-49D7-8C03-04F88A120FEA}</entityData>
 						</item>
-						<item type="traktor.world.ExternalEntityData" version="1,traktor.world.EntityData:2">
+						<item type="traktor.world.ExternalEntityData" version="1,traktor.world.EntityData:3">
 							<id>{8C8E9CF7-3C54-492C-B9EA-F8C592FC4C32}</id>
 							<name>Rock 02</name>
 							<state>
 								<visible>true</visible>
 								<dynamic>false</dynamic>
 								<locked>false</locked>
+								<resident>false</resident>
 							</state>
 							<transform>
 								<translation>27.926472, 11.398551, -46.868549, 0</translation>
@@ -857,13 +897,14 @@
 							<components/>
 							<entityData>{59E61CFC-CC27-49D7-8C03-04F88A120FEA}</entityData>
 						</item>
-						<item type="traktor.world.ExternalEntityData" version="1,traktor.world.EntityData:2">
+						<item type="traktor.world.ExternalEntityData" version="1,traktor.world.EntityData:3">
 							<id>{134B9C71-9900-48E5-AFC1-7EB51980FDCB}</id>
 							<name>Rock 02</name>
 							<state>
 								<visible>true</visible>
 								<dynamic>false</dynamic>
 								<locked>false</locked>
+								<resident>false</resident>
 							</state>
 							<transform>
 								<translation>19.691469, 9.09339, -51.20145, 0</translation>
@@ -872,13 +913,14 @@
 							<components/>
 							<entityData>{59E61CFC-CC27-49D7-8C03-04F88A120FEA}</entityData>
 						</item>
-						<item type="traktor.world.ExternalEntityData" version="1,traktor.world.EntityData:2">
+						<item type="traktor.world.ExternalEntityData" version="1,traktor.world.EntityData:3">
 							<id>{07B37DAD-83E5-4027-8B9C-3A3A0108BA06}</id>
 							<name>Rock 02</name>
 							<state>
 								<visible>true</visible>
 								<dynamic>false</dynamic>
 								<locked>false</locked>
+								<resident>false</resident>
 							</state>
 							<transform>
 								<translation>11.02182, 10.930944, -29.21405, 0</translation>
@@ -887,13 +929,14 @@
 							<components/>
 							<entityData>{59E61CFC-CC27-49D7-8C03-04F88A120FEA}</entityData>
 						</item>
-						<item type="traktor.world.ExternalEntityData" version="1,traktor.world.EntityData:2">
+						<item type="traktor.world.ExternalEntityData" version="1,traktor.world.EntityData:3">
 							<id>{069E4D52-C000-4F6A-B32E-7D8D65369F7A}</id>
 							<name>Rock 02</name>
 							<state>
 								<visible>true</visible>
 								<dynamic>false</dynamic>
 								<locked>false</locked>
+								<resident>false</resident>
 							</state>
 							<transform>
 								<translation>34.914787, 10.930944, -27.575451, 0</translation>
@@ -902,13 +945,14 @@
 							<components/>
 							<entityData>{59E61CFC-CC27-49D7-8C03-04F88A120FEA}</entityData>
 						</item>
-						<item type="traktor.world.ExternalEntityData" version="1,traktor.world.EntityData:2">
+						<item type="traktor.world.ExternalEntityData" version="1,traktor.world.EntityData:3">
 							<id>{D3ED9014-8E7F-48B6-807D-462CC080E62B}</id>
 							<name>Pipe Bend</name>
 							<state>
 								<visible>true</visible>
 								<dynamic>false</dynamic>
 								<locked>false</locked>
+								<resident>false</resident>
 							</state>
 							<transform>
 								<translation>0.15898, 13.966358, -39.40691, 0</translation>
@@ -917,13 +961,14 @@
 							<components/>
 							<entityData>{AC822C0C-2F6D-4C5D-8318-8ACE65906102}</entityData>
 						</item>
-						<item type="traktor.world.ExternalEntityData" version="1,traktor.world.EntityData:2">
+						<item type="traktor.world.ExternalEntityData" version="1,traktor.world.EntityData:3">
 							<id>{73A6B284-F616-8E4D-BA3C-01E91D362833}</id>
 							<name>Pillar 02</name>
 							<state>
 								<visible>true</visible>
 								<dynamic>false</dynamic>
 								<locked>false</locked>
+								<resident>false</resident>
 							</state>
 							<transform>
 								<translation>215.828156, 64.418175, -152.581253, 0</translation>
@@ -932,13 +977,14 @@
 							<components/>
 							<entityData>{16F8F110-7098-4745-8D08-F4EE935030A6}</entityData>
 						</item>
-						<item type="traktor.world.ExternalEntityData" version="1,traktor.world.EntityData:2">
+						<item type="traktor.world.ExternalEntityData" version="1,traktor.world.EntityData:3">
 							<id>{9C541C96-1731-A34D-84CD-37B7F2AB66E3}</id>
 							<name>Pillar 02</name>
 							<state>
 								<visible>true</visible>
 								<dynamic>false</dynamic>
 								<locked>false</locked>
+								<resident>false</resident>
 							</state>
 							<transform>
 								<translation>-77.567863, 32.825665, -201.170303, 0</translation>
@@ -947,13 +993,14 @@
 							<components/>
 							<entityData>{16F8F110-7098-4745-8D08-F4EE935030A6}</entityData>
 						</item>
-						<item type="traktor.world.ExternalEntityData" version="1,traktor.world.EntityData:2">
+						<item type="traktor.world.ExternalEntityData" version="1,traktor.world.EntityData:3">
 							<id>{D49145D8-2980-BC4B-BCEC-0DBC6CE04EFA}</id>
 							<name>Pillar 02</name>
 							<state>
 								<visible>true</visible>
 								<dynamic>false</dynamic>
 								<locked>false</locked>
+								<resident>false</resident>
 							</state>
 							<transform>
 								<translation>-130.371094, 32.825665, -199.243942, 0</translation>
@@ -966,13 +1013,14 @@
 				</item>
 			</components>
 		</item>
-		<item type="traktor.world.EntityData" version="2">
+		<item type="traktor.world.EntityData" version="3">
 			<id>{44D702D3-2BC1-4339-BB34-5A674389A4E1}</id>
 			<name>Terrain</name>
 			<state>
 				<visible>true</visible>
 				<dynamic>false</dynamic>
 				<locked>false</locked>
+				<resident>false</resident>
 			</state>
 			<transform>
 				<translation>0, 0, 0, 0</translation>
@@ -981,13 +1029,14 @@
 			<components>
 				<item type="traktor.world.GroupComponentData">
 					<entityData>
-						<item type="traktor.world.EntityData" version="2">
+						<item type="traktor.world.EntityData" version="3">
 							<id>{65FA0EA1-E333-4623-8043-E751AF58013F}</id>
 							<name>Terrain</name>
 							<state>
 								<visible>true</visible>
 								<dynamic>false</dynamic>
 								<locked>false</locked>
+								<resident>false</resident>
 							</state>
 							<transform>
 								<translation>4.726512, 0, 1.944075, 0</translation>
@@ -998,7 +1047,7 @@
 									<terrain>{090EF9AF-48B5-45F6-9432-18D15C5A72B0}</terrain>
 								</item>
 								<item type="traktor.physics.RigidBodyComponentData" version="1">
-									<bodyDesc type="traktor.physics.StaticBodyDesc" version="5">
+									<bodyDesc type="traktor.physics.StaticBodyDesc" version="6">
 										<shape type="traktor.physics.HeightfieldShapeDesc" version="6,traktor.physics.ShapeDesc:6">
 											<localTransform>
 												<translation>0, 0, 0, 0</translation>
@@ -1017,6 +1066,7 @@
 										<friction>0.75</friction>
 										<restitution>0</restitution>
 										<kinematic>false</kinematic>
+										<walkable>true</walkable>
 									</bodyDesc>
 									<eventCollide/>
 									<transformFilter>0</transformFilter>
@@ -1033,7 +1083,7 @@
 										</item>
 									</plants>
 								</item>
-								<item type="traktor.terrain.OceanComponentData" version="5">
+								<item type="traktor.terrain.OceanComponentData" version="6">
 									<shaderWave>{3ABA4673-C5A5-404E-8563-CE8A6E043AC4}</shaderWave>
 									<shader>{FB9B7138-B7B2-E341-82EB-453BE2B558A8}</shader>
 									<shallowTint>0.462745, 0.462745, 0.462745, 1</shallowTint>
@@ -1050,6 +1100,9 @@
 										<gamma>0.5</gamma>
 										<shortWavesFade>0.08</shortWavesFade>
 									</spectrum>
+									<quality>2</quality>
+									<tileSize>64</tileSize>
+									<lodCount>8</lodCount>
 								</item>
 							</components>
 						</item>
