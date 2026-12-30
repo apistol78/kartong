@@ -3,6 +3,26 @@
 	<guid>{A4AAB902-7E15-2C46-8A90-A59DD837B553}</guid>
 	<primaryType>traktor.hf.HeightfieldAsset</primaryType>
 	<blobs>
-		<item>Data</item>
+		<item>L0_Attribute0_0_0</item>
+		<item>L0_Attribute1_0_0</item>
+		<item>L0_Attribute3_0_0</item>
+		<item>L0_Colors_0_0</item>
+		<item>L0_Cuts_0_0</item>
+		<item>L0_Heights_0_0</item>
+		<item>L0_Splats_0_0</item>
+		<item>Output_Attribute0_0_0</item>
+		<item>Output_Attribute1_0_0</item>
+		<item>Output_Attribute3_0_0</item>
+		<item>Output_Colors_0_0</item>
+		<item>Output_Cuts_0_0</item>
+		<item>Output_Heights_0_0</item>
+		<item>Output_Splats_0_0</item>
+		<item>Overview_Attribute0_0_0</item>
+		<item>Overview_Attribute1_0_0</item>
+		<item>Overview_Attribute3_0_0</item>
+		<item>Overview_Colors_0_0</item>
+		<item>Overview_Cuts_0_0</item>
+		<item>Overview_Heights_0_0</item>
+		<item>Overview_Splats_0_0</item>
 	</blobs>
 </object>
